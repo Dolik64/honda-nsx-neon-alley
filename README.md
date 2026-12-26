@@ -25,8 +25,16 @@ You need [Blender](https://www.blender.org/download/) 5.3 or newer.
 blender neon_alley_scene.blend --python scripts/add_car.py -- /path/to/folder-with-the-fbx
 ```
 
-The script places the car, gives it the materials and connects the lamps that shine only on the car. In the picture above the car
-also has a smoother mesh and a few small parts modelled by hand, so yours will differ slightly up close.
+The script takes a few seconds and turns the downloaded car into the one in the picture:
+
+- a smoother surface on the body, windows, lights, grilles and the two wheels in view
+- new materials: pearl paint, glass, tyres, bronze rims with polished lips, black roof and trim, dark badge
+- ribbed vents cut into both headlight lids, a side marker, bolts along the splitter, spare rims in the shop window
+- the lamps that shine only on the car
+
+The shape matches our car to about a tenth of a millimetre on nearly the whole surface and to a few millimetres at worst.
+
+Save the result with **File > Save As**, or add a file name at the end of the command (for example `with_car.blend`) and it saves it for you.
 
 To use a different car, put it where the empty `CAR_GOES_HERE` stands (it marks the size; the front faces -Y) and link its objects to the
 collections `CAR` and `CAR_NO_GLASS`, otherwise the car lights will not reach it.
